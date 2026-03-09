@@ -1,0 +1,258 @@
+Group	Accession	Title	Source name	Histopathological diagnostic
+GSM97793	HF0017_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+GSM97794	HF0024_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97795	HF0026_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+GSM97796	HF0031_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97797	HF0050_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97798	HF0066_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97799	HF0087_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97800	HF0088_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97801	HF0089_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97802	HF0108_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+GSM97803	HF0120_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97804	HF0131_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97805	HF0137_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97806	HF0138_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97807	HF0141_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97808	HF0142_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97809	HF0151_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97810	HF0152_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+GSM97811	HF0163_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97812	HF0171_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97813	HF0180_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97814	HF0184_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97815	HF0189_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+GSM97816	HF0201_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97817	HF0211_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97818	HF0212_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97819	HF0218_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97820	HF0232_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97821	HF0244_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97822	HF0251_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+GSM97823	HF0285_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97824	HF0291_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97825	HF0295_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97826	HF0300-3_U133P2	Brain tissue from patient	
+GSM97827	HF0303_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97828	HF0312_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97829	HF0316_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97830	HF0329_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97831	HF0332_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+GSM97832	HF0350_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97833	HF0377_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97834	HF0383_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97835	HF0434_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97836	HF0442-5_U133P2	Brain tissue from patient	
+GSM97837	HF0450_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+GSM97838	HF0453_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97839	HF0460_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97840	HF0467_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97841	HF0471_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97842	HF0488_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97843	HF0491_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+GSM97844	HF0505_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97845	HF0510_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+GSM97846	HF0512_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97847	HF0520_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97848	HF0523_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97849	HF0526_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97850	HF0533_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97851	HF0543_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97852	HF0583_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97853	HF0593_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97854	HF0615_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97855	HF0616_U133P2	Brain tissue from epilepsy patient	non-tumor
+GSM97856	HF0627_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97857	HF0639_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97858	HF0652-4_U133P2	Brain tissue from patient	
+GSM97859	HF0654_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97860	HF0670_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97861	HF0702_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97862	HF0726_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97863	HF0790_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97864	HF0813_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97865	HF0816_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+GSM97866	HF0822_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97867	HF0828_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+GSM97868	HF0835_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97869	HF0850_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97870	HF0855_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97871	HF0894_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97872	HF0897_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97873	HF0899_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97874	HF0914_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97875	HF0920_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97876	HF0931_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97877	HF0936_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97878	HF0953_U133P2_2	Brain tissue from glioma patient	astrocytoma, grade 2
+GSM97879	HF0954-2_U133P2	Brain tissue from patient	
+GSM97880	HF0960_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97881	HF0962_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97882	HF0963_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97883	HF0966_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+GSM97884	HF0975_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+GSM97885	HF0982_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97886	HF0986_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97887	HF0990_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97888	HF0992_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97889	HF0996_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97890	HF1000_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+GSM97891	HF1057_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97892	HF1058_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97893	HF1077_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97894	HF1078_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+GSM97895	HF1097_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97896	HF1122_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97897	HF1136_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+-
+GSM97898	HF1137_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97899	HF1139_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97900	HF1150_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+-
+GSM97901	HF1156_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97902	HF1167_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97903	HF1178_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97904	HF1185_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+-
+GSM97905	HF1186_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97906	HF1191_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97907	HF1219_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+-
+GSM97908	HF1220_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97909	HF1227_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97910	HF1232_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97911	HF1235_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97912	HF1242_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97913	HF1246_U133P2	Brain tissue from glioma patient	astrocytoma, grade 2
+-
+GSM97914	HF1255_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97915	HF1262_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97916	HF1269_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97917	HF1280_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97918	HF1286_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97919	HF1292_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97920	HF1295_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97921	HF1316_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97922	HF1318_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97923	HF1325_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97924	HF1326_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97925	HF1334_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+-
+GSM97926	HF1338_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97927	HF1344_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97928	HF1345_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97929	HF1348_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97930	HF1356_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97931	HF1357_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97932	HF1366_U133P2	Brain tissue from glioma patient	astrocytoma, grade 2
+-
+GSM97933	HF1380_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97934	HF1381_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97935	HF1382_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97936	HF1397_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97937	HF1407_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97938	HF1409_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97939	HF1442_U133P2	Brain tissue from glioma patient	astrocytoma, grade 2
+-
+GSM97940	HF1458_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97941	HF1469_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97942	HF1475_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97943	HF1487_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97944	HF1489_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97945	HF1490_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97946	HF1492_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97947	HF1493_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 3
+-
+GSM97948	HF1494_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97949	HF1502_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97950	HF1509_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97951	HF1511_U133P2	Brain tissue from glioma patient	astrocytoma, grade 2
+-
+GSM97952	HF1517_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97953	HF1534_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97954	HF1538_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97955	HF1540_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97956	HF1551_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97957	HF1568_U133P2	Brain tissue from glioma patient	astrocytoma, grade 2
+-
+GSM97958	HF1581_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97959	HF1585_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97960	HF1587_U133P2	Brain tissue from glioma patient	astrocytoma, grade 3
+-
+GSM97961	HF1589_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97962	HF1606_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97963	HF1608_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97964	HF1613_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97965	HF1618_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97966	HF1628_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97967	HF1640_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97968	HF1667_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97969	HF1671_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97970	HF1677_U133P2	Brain tissue from glioma patient	oligodendroglioma, grade 2
+-
+GSM97971	HF1702_U133P2	Brain tissue from glioma patient	glioblastoma, grade 4
+-
+GSM97972	HF1708_U133P2	Brain tissue from glioma patient	astrocytoma, grade 2
